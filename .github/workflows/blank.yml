@@ -75,6 +75,11 @@ jobs:
           echo "Topildi: $APK"
           cp "$APK" MROS-Xabarlar.apk
           ls -la MROS-Xabarlar.apk
+          # Versiya nomi gradle.properties'dan (appVersion=7.0.9)
+          V=$(grep -E '^appVersion=' gradle.properties 2>/dev/null | head -n 1 | cut -d= -f2 | tr -d '[:space:]')
+          if [ -z "$V" ]; then V=7.0.9; fi
+          echo "APP_VERSION=$V" >> "$GITHUB_ENV"
+          echo "Versiya: $V (build ${{ github.run_number }})"
           echo "## ✅ APK tayyor — Releases bo'limidan yuklab oling" >> "$GITHUB_STEP_SUMMARY"
 
       - uses: actions/upload-artifact@v4
@@ -88,8 +93,9 @@ jobs:
         if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.0.${{ github.run_number }}
-          name: MROS SMS 1.0.${{ github.run_number }}
-          body: "MROS SMS 1.0.${{ github.run_number }} — iOS 27 uslubidagi SMS ilova. Ilova ichida: Sozlamalar → Yangilanishlar."
+          # Tag: v7.0.9-b13 — "-b" dan keyingi raqam ilova ichidagi yangilanish tekshiruvi uchun (build raqami)
+          tag_name: v${{ env.APP_VERSION }}-b${{ github.run_number }}
+          name: MROS SMS ${{ env.APP_VERSION }}
+          body: "MROS SMS ${{ env.APP_VERSION }} (build ${{ github.run_number }}) — iOS 27 uslubidagi SMS ilova. Ilova ichida: Sozlamalar → Yangilanishlar."
           files: MROS-Xabarlar.apk
           make_latest: true
