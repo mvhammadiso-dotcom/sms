@@ -9,6 +9,15 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
   qo'yib yuborganda jele kabi tebranadi
 - Android 12 da: xiralik + yarim shaffof rang; undan pastda oddiy shaffof fon
 
+## Yangi (5-reviziya)
+- **Rejalashtirilgan SMS:** yuborish ↑ ni bosib turing → “Keyinroq yuborish” (15 daqiqa, 1 soat, bugun 21:00, ertaga 09:00, istalgan vaqt).
+  Telefon o'chib-yonsa ham yuboriladi. Ro'yxat: Sozlamalar → Rejalashtirilgan xabarlar.
+- **Ilova qulfi:** Sozlamalar → Maxfiylik — barmoq izi / yuz / PIN.
+- **Matn o'lchami:** Sozlamalar → Matn o'lchami.
+- **Tiniq shisha:** tugmalar va menyular orqasidagi kontent ko'rinadi (kamroq xiralik va oq rang).
+- **Yangi ikonka:** yashil shisha, muzli yarim shaffof pufak.
+- Ilova ichidan yangilanish GitHub API cheklovi (403) bo'lsa ham ishlaydi.
+
 ## Yangi (4-reviziya)
 - **Chat foni:** Sozlamalar → Chat foni — galereyadan rasm, 12 ta gradient (Okean, Shafaq, Aurora…), 8 ta rang,
   xiralik slayderi, jonli ko'rinish. Har bir suhbatga alohida fon (ism ustiga bosing → “Chat foni”).
