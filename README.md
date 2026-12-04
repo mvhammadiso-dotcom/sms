@@ -1,1 +1,130 @@
-# sms
+# MROS SMS — iOS 27 uslubidagi SMS ilova (Android)
+
+Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
+- shaffof ("clear") shisha — orqadagi kontent ko'rinib turadi, ozgina xiralik va to'yingan ranglar
+- chetlarda gumbaz shaklidagi linza: orqa fon sinib, kattalashib ko'rinadi
+- rang ajralishi (chromatic aberration) — chetda R/G/B biroz siljiydi
+- yorug'lik nuri (specular): yuqori-chap chetda yorqin chiziq, pastki-o'ngda kuchsiz aks
+- "suyuq" tugmalar: bosganda kattalashadi, barmoq tomonga egiladi, barmoq ostida yorishadi,
+  qo'yib yuborganda jele kabi tebranadi
+- Android 12 da: xiralik + yarim shaffof rang; undan pastda oddiy shaffof fon
+
+## Yangi (4-reviziya)
+- **Chat foni:** Sozlamalar → Chat foni — galereyadan rasm, 12 ta gradient (Okean, Shafaq, Aurora…), 8 ta rang,
+  xiralik slayderi, jonli ko'rinish. Har bir suhbatga alohida fon (ism ustiga bosing → “Chat foni”).
+  Fon ustida vaqt va holat yozuvlari shisha kapsulada — yaxshi o'qiladi.
+- **Xabar ovozlari:** 7 ta original ovoz (Kristall, Shisha, Tomchi, Nota, Aurora, Puls, Qo'ng'iroqcha), tizim ovozi,
+  telefondagi ovozlar yoki o'z faylingiz (masalan iPhone SMS ovozi) — Sozlamalar → Bildirishnomalar → Xabar ovozi.
+- **Premium ikonka:** realistik Liquid Glass — shaffof pufak, Fresnel chet, rang ajralishi, kaustika, 3D nuqtalar.
+- **Tezlik:** R8 optimizatsiya + baseline profile (tezroq ochilish va silliq scroll), ilovaga qaytganda butun ro'yxat
+  qayta yuklanmaydi, avatarlar keshdan darhol chiqadi.
+- **Termux'dan yangilash:** `bash smsyangilash.sh` (pastda).
+
+## Yangi (3-reviziya)
+- **Bildirishnomalar:** iOS kabi dumaloq avatar, Android "Suhbatlar" bo'limida chiqadi (suhbat yorlig'i),
+  bir nechta suhbat bitta guruhga yig'iladi, kod bo'lsa "Nusxalash" birinchi tugma, nomli jo'natuvchiga "Javob" chiqmaydi,
+  qulflangan ekranda matn yashirinadi, qisqa qo'sh titrash, yashil chiroq.
+  Ilova ochiq bo'lsa — tepadan **shisha banner** tushadi (bosish — ochish, yuqoriga surish — yopish).
+  Sozlamalar → Bildirishnomalar: matnni yashirish, ovoz va titrash, sinab ko'rish. Yangi versiya chiqsa ham xabar beradi.
+- **Suvdek shisha (oq va qora fonda ham):** markazi lupa kabi kattalashtiradi, yuqori-chapda yaltiroq dog',
+  pastda yorug'lik to'planishi (kaustika), oq fonda chetlari to'qroq, qora fonda yorqinroq (Fresnel).
+  Rangli tugmalar (Davom etish, O'chirish, Creator, yuborish) ham suv tomchisi kabi.
+- **Animatsiyalar:** kalit (switch) tugmachasi bosilganda shishaga aylanib cho'ziladi, ogohlantirish oynasi tomchidek "tushadi",
+  yuborish strelkasi uchib ketadi, suhbatlar ochilganda ketma-ket suzib chiqadi, o'qilmagan nuqta "pop" bo'ladi,
+  tugmalar bosilganda titraydi (haptic), bosib turish — titrash bilan.
+
+## Yangi (2-reviziya)
+- **Suyuq tugmalar:** bosganda suv tomchisidek kengayadi, barmoq tomonga cho'ziladi, bosilgan joydan to'lqin tarqaladi;
+  menyular tugmaning o'zidan "morf" bo'lib ochiladi (filtr, "+", ism ustidagi menyu, effektlar)
+- **Ekran effektlari:** Konfetti, Sharlar, Yuraklar, Mushaklar, Qor — yuborish tugmasini bosib turing;
+  "Tabriklayman", "Tug'ilgan kuning bilan", "Yangi yil", "Seni sevaman" so'zlari avtomatik yoqadi
+- **Animatsiyalar:** yangi xabar pastdan suzib chiqadi, ro'yxat elementlari silliq joy almashadi
+- **Xabarlar ichidan qidiruv** — natijani bossangiz o'sha xabarga o'tib, yoritib ko'rsatadi
+- **Ovozsiz suhbatlar**, **raqamni bloklash**, **filtrlar** (Ma'lum / Noma'lum / O'qilmagan), **xabar tafsilotlari**
+- **"Yangi nima bor"** — yangilangandan keyin ochilganda funksiyalardan qanday foydalanishni tushuntiradi
+- **Sozlamalar → eng pastida:** Yangilanishlar 🔄 (ilova ichidan yuklab o'rnatish), Telegram kanal, Info (versiya, yaratuvchi)
+
+## Ilova ichidan yangilanish
+Versiya raqami = GitHub Actions run raqami (`1.0.N`). Ilova GitHub Releases'dagi eng so'nggi APK'ni tekshiradi.
+**Repo public (ochiq) bo'lishi kerak** — yopiq repo'dan ilova release'ni ko'ra olmaydi.
+Birinchi o'rnatishda Android "noma'lum ilovalarni o'rnatish" ruxsatini so'raydi.
+
+## Imkoniyatlar
+
+**Suhbatlar ro'yxati**
+- Katta "Xabarlar" sarlavhasi, aylantirganda kichrayadi
+- Qadalgan suhbatlar (yuqorida katta avatarlar, 3 tadan)
+- O'ngga surish → O'qildi / O'qilmagan, Qadash; chapga surish → O'chirish
+- Bosib turish → kontekst menyusi (shisha panel)
+- Pastda shisha qidiruv maydoni (ism, matn yoki raqam bo'yicha)
+- "…" menyusi: Barcha xabarlar / O'qilmaganlar / Hammasini o'qilgan qilish / Sozlamalar
+
+**Chat**
+- iMessage pufaklari "dum" bilan, guruhlash, vaqt sarlavhalari (Bugun, Kecha, Dushanba…)
+- Ko'k pufak rangi ekrandagi joyiga qarab gradient bo'lib o'zgaradi (iOS kabi)
+- Faqat emoji bo'lsa (1–3 ta) — katta emoji, pufaksiz
+- Chapga surish → har bir xabarning vaqti chiqadi
+- O'ngga surish yoki tizim "orqaga" ishorasi → iOS kabi orqaga qaytish (predictive back)
+- Bosib turish yoki ikki marta bosish → tapback (❤️ 👍 👎 😂 ‼️ ❓) + Nusxa olish / O'chirish / Qayta yuborish
+- "Yuborilmoqda…" chizig'i, "Yuborildi", "Yetkazildi", "Yuborilmadi" (qizil ! — bosib qayta yuborish)
+- Havolalar va telefon raqamlari bosiladigan
+- Ikki SIM bo'lsa — maydon ichida "SIM 1 / SIM 2" tugmasi
+- "+" → tezkor javoblar
+- Tepada: avatar + ism (bosib kontaktni ochish), qo'ng'iroq tugmasi
+
+**Bildirishnomalar**
+- Bildirishnomaning o'zidan javob yozish, "O'qildi" tugmasi
+- SMS tasdiqlash kodi bo'lsa — "Nusxalash: 123456" tugmasi
+
+**Boshqa**
+- Yangi xabar oynasi (iOS sheet kabi pastdan chiqadi), kontaktlardan tanlash yoki raqam yozish
+- Sozlamalar: asosiy SMS ilova, yetkazilganlik hisoboti, SIM tanlash, mavzu (tizim/yorug'/qorong'i),
+  pufak rangi (ko'k/yashil), Liquid Glass yoqish/o'chirish
+- Qo'ng'iroqni rad etib "SMS bilan javob berish" ishlaydi
+
+**Cheklovlar:** MMS yuklab olinmaydi va yuborilmaydi (eski MMS'lar matni va rasmi ko'rinadi).
+Reaksiyalar faqat shu telefonda saqlanadi, qabul qiluvchiga yuborilmaydi.
+
+## APK yig'ish (GitHub Actions)
+
+### Telefondan (eng oson)
+1. github.com da yangi repo oching (masalan `mros-xabarlar`).
+2. **Add file → Upload files** → `MROS-Xabarlar.zip` faylini yuklang → **Commit**.
+3. **Add file → Create new file** → nomiga aynan `.github/workflows/build.yml` deb yozing,
+   ichiga shu loyihadagi `.github/workflows/build.yml` matnini qo'ying → **Commit**.
+4. **Actions** bo'limiga o'ting → "APK yig'ish" ishini oching (5–8 daqiqa).
+5. Tugagach pastdagi **Artifacts** dan `MROS-Xabarlar-APK` ni yuklab oling, ichida `MROS-Xabarlar.apk`.
+
+Workflow repoda faqat zip bo'lsa uni o'zi ochadi.
+
+### Kompyuterdan
+Zip'ni ochib, barcha fayllarni (shu jumladan `.github` papkasini) repoga yuklang — Actions o'zi ishga tushadi.
+
+## Termux'dan yangilash
+1. Termux'da bir marta: `pkg install -y git curl unzip && termux-setup-storage`
+2. Yangi `MROS-Xabarlar.zip` ni telefonning **Download** papkasiga yuklab oling.
+3. `bash smsyangilash.sh` (skript repoda bor; birinchi marta: `curl -LO https://raw.githubusercontent.com/mvhammadiso-dotcom/sms/main/smsyangilash.sh`)
+4. Birinchi marta GitHub token so'raydi (Settings → Developer settings → Tokens (classic), `repo` + `workflow` belgilari).
+5. Skript zipni repoga yuklaydi → Actions APK yig'adi → ilovada Sozlamalar → Yangilanishlar.
+
+## O'rnatish
+1. APK'ni o'rnating (noma'lum manbalarga ruxsat bering).
+2. Ilovani oching → **Davom etish** → "Xabarlar"ni **asosiy SMS ilova** qilib tanlang.
+3. Kontaktlar, bildirishnoma va telefon ruxsatlarini bering.
+
+Barcha versiyalar bitta kalit (`keystore/mros.jks`) bilan imzolanadi — yangi APK eskisining ustiga o'rnatiladi.
+Bu kalit faqat shaxsiy foydalanish uchun; ilovani Play Market'ga chiqarmoqchi bo'lsangiz, yangi kalit yarating.
+
+## Loyiha tuzilishi
+```
+app/src/main/java/uz/mros/messages/
+  MainActivity.kt, MessagesApp.kt
+  data/     SmsRepo (SMS/MMS bazasi), Contacts, Prefs, Photos, Models
+  sms/      SmsSender, Receivers (kiruvchi SMS, hisobotlar, bildirishnoma tugmalari), Notifier, HeadlessSmsSendService
+  ui/glass/ Glass.kt — Liquid Glass effekti
+  ui/nav/   Nav.kt — iOS push/pop animatsiyalari, orqaga surish
+  ui/screens/ Suhbatlar, Chat, Yangi xabar, Sozlamalar, Kirish
+  ui/components/ ikonkalar, tugmalar, menyular, xabar maydoni
+```
+
+Talablar: Android 8.0+ (minSdk 26). Blur — Android 12+, refraction — Android 13+.
