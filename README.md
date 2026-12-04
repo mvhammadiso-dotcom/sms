@@ -1,13 +1,22 @@
 # MROS SMS — iOS 27 uslubidagi SMS ilova (Android)
 
 Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
-- shaffof ("clear") shisha — orqadagi kontent ko'rinib turadi, ozgina xiralik va to'yingan ranglar
-- chetlarda gumbaz shaklidagi linza: orqa fon sinib, kattalashib ko'rinadi
+- shaffof ("clear") shisha — o'rtasi tiniq linza, orqadagi kontent aniq ko'rinadi
+- faqat chetdagi tor zonada gumbaz shaklidagi linza: orqa fon sinib, kattalashib ko'rinadi
 - rang ajralishi (chromatic aberration) — chetda R/G/B biroz siljiydi
 - yorug'lik nuri (specular): yuqori-chap chetda yorqin chiziq, pastki-o'ngda kuchsiz aks
 - "suyuq" tugmalar: bosganda kattalashadi, barmoq tomonga egiladi, barmoq ostida yorishadi,
-  qo'yib yuborganda jele kabi tebranadi
+  qo'yib yuborganda bitta yumshoq "suv" harakati bilan qaytadi
 - Android 12 da: xiralik + yarim shaffof rang; undan pastda oddiy shaffof fon
+
+## Versiya 7.0.9
+- **Liquid Glass 7.0:** tugmalar, menyular va panellar — tiniq linza: o'rtasi toza, sinish faqat chetda,
+  o'rtasi 1:1 tiniq, chetdagi zonada fon cho'zilib sinadi, kamalak tovlanish va yorqin qirra (iOS 26 dagidek). Menyular yengil muzli.
+- **3D shisha tugmalar:** chatni yonga surganda chiqadigan tugmalar, yuborish ↑ va rangli tugmalar — 3D rangli shisha
+  (qalin chetlar, tepada aks, pastda ichki nur, yorqin qirra va bevel).
+- **Qaltirash tuzatildi:** Filtr tugmasi menyusi va chatdagi ism/raqam menyusi endi silliq, oshib ketmasdan ochiladi.
+- **Telegram:** Sozlamalardagi kanal va muallif havolasi brauzer emas, to'g'ridan-to'g'ri Telegram ilovasini ochadi.
+- **Versiya nomi:** `gradle.properties` dagi `appVersion=7.0.9`. Release tegi: `v7.0.9-b<run raqami>`.
 
 ## Yangi (5-reviziya)
 - **Rejalashtirilgan SMS:** yuborish ↑ ni bosib turing → “Keyinroq yuborish” (15 daqiqa, 1 soat, bugun 21:00, ertaga 09:00, istalgan vaqt).
@@ -54,7 +63,10 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
 - **Sozlamalar → eng pastida:** Yangilanishlar 🔄 (ilova ichidan yuklab o'rnatish), Telegram kanal, Info (versiya, yaratuvchi)
 
 ## Ilova ichidan yangilanish
-Versiya raqami = GitHub Actions run raqami (`1.0.N`). Ilova GitHub Releases'dagi eng so'nggi APK'ni tekshiradi.
+Versiya nomi `gradle.properties` dagi `appVersion` (hozir **7.0.9**), build raqami = GitHub Actions run raqami.
+Release tegi `v7.0.9-b13` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
+Yangi versiya nomi kerak bo'lsa — `appVersion` ni o'zgartiring (masalan `7.1.0`).
+Ilova GitHub Releases'dagi eng so'nggi APK'ni tekshiradi.
 **Repo public (ochiq) bo'lishi kerak** — yopiq repo'dan ilova release'ni ko'ra olmaydi.
 Birinchi o'rnatishda Android "noma'lum ilovalarni o'rnatish" ruxsatini so'raydi.
 
