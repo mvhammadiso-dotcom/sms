@@ -9,7 +9,7 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
   qo'yib yuborganda bitta yumshoq "suv" harakati bilan qaytadi
 - Android 12 da: xiralik + yarim shaffof rang; undan pastda oddiy shaffof fon
 
-## Versiya 7.0.9 (build 14)
+## Versiya 8.0.9
 - **Yuborishni bekor qilish:** xabar 5 soniyadan keyin ketadi, shu orada “Bekor qilish” — matn qaytadi.
   Sozlamalar → SMS → Yuborishni bekor qilish (o'chiq / 5 / 10 soniya).
 - **Havolalar to'g'ridan-to'g'ri ilovada:** t.me → Telegram, instagram.com → Instagram, TikTok, YouTube, WhatsApp, Facebook,
@@ -80,8 +80,8 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
 - **Sozlamalar → eng pastida:** Yangilanishlar 🔄 (ilova ichidan yuklab o'rnatish), Telegram kanal, Info (versiya, yaratuvchi)
 
 ## Ilova ichidan yangilanish
-Versiya nomi `gradle.properties` dagi `appVersion` (hozir **7.0.9**), build raqami = GitHub Actions run raqami.
-Release tegi `v7.0.9-b13` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
+Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.0.9**), build raqami = GitHub Actions run raqami.
+Release tegi `v8.0.9-b17` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
 Yangi versiya nomi kerak bo'lsa — `appVersion` ni o'zgartiring (masalan `7.1.0`).
 Ilova GitHub Releases'dagi eng so'nggi APK'ni tekshiradi.
 **Repo public (ochiq) bo'lishi kerak** — yopiq repo'dan ilova release'ni ko'ra olmaydi.
