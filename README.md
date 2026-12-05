@@ -9,6 +9,23 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
   qo'yib yuborganda bitta yumshoq "suv" harakati bilan qaytadi
 - Android 12 da: xiralik + yarim shaffof rang; undan pastda oddiy shaffof fon
 
+## Versiya 7.0.9 (build 14)
+- **Yuborishni bekor qilish:** xabar 5 soniyadan keyin ketadi, shu orada “Bekor qilish” — matn qaytadi.
+  Sozlamalar → SMS → Yuborishni bekor qilish (o'chiq / 5 / 10 soniya).
+- **Havolalar to'g'ridan-to'g'ri ilovada:** t.me → Telegram, instagram.com → Instagram, TikTok, YouTube, WhatsApp, Facebook,
+  X, Spotify, Google/Yandex xarita, Payme, Click, Uzum va boshqalar (ilova bo'lmasa — brauzer).
+  Telefon → qo'ng'iroq, USSD (*100#) → terish, karta raqami → nusxalash, sana → kalendar.
+- **Chatda qidirish:** ism ustiga bosing → “Chatda qidirish”, topilganlar sariq, ⌃ ⌄ bilan o'tish.
+- **Butun ekran:** kontent soat/batareya orqasigacha, tepada qora chiziq yo'q (yumshoq xiralashish).
+- **Dynamic Island:** ilova ochiq bo'lsa — kamera teshigidan chiqadigan qora orolcha (barcha telefonlarda).
+  Android 16 da tizim orolchasi / Now Bar / Live Updates (Samsung One UI 8, HyperOS 3, OriginOS, ColorOS, Pixel) —
+  bu ishlab chiqaruvchiga bog'liq. Sozlamalar → Bildirishnomalar → Dynamic Island.
+- **Suyuq qidiruv paneli:** bosilganda kengayadi, tepaga/pastga tortilsa suvdek cho'zilib tebranib qaytadi.
+- **Tezlik:** shisha shaderi bitta umumiy nusxa va ilova ochilishida fonda tayyorlanadi (menyular darhol ochiladi),
+  menyu animatsiyasi har kadrda qayta kompozitsiyasiz, havolalar keshlanadi, ro'yxatlarda contentType.
+- **Animatsiyalar:** menyu avval eniga, keyin bo'yiga suv tomchisidek yoyiladi, qatorlar ketma-ket chiqadi;
+  yopilishda tugmaga qaytib kiradi. Sahifadan chiqish tez boshlanib yumshoq tugaydi.
+
 ## Versiya 7.0.9
 - **Liquid Glass 7.0:** tugmalar, menyular va panellar — tiniq linza: o'rtasi toza, sinish faqat chetda,
   o'rtasi 1:1 tiniq, chetdagi zonada fon cho'zilib sinadi, kamalak tovlanish va yorqin qirra (iOS 26 dagidek). Menyular yengil muzli.
