@@ -9,6 +9,11 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
   qo'yib yuborganda bitta yumshoq "suv" harakati bilan qaytadi
 - Android 12 da: xiralik + yarim shaffof rang; undan pastda oddiy shaffof fon
 
+## Versiya 8.2.2
+- Kontakt oynasi: dumaloq tugmalar ekran eniga teng bo'linadi — "Kontakt" tugmasi endi siqilib qolmaydi
+  (katta shrift yoki kattalashtirilgan ekran o'lchamida ham). Kartochkalar xiralashgan fonning o'zini sindiradi —
+  pastdagi kartochka kulrang bo'lib qolmaydi.
+
 ## Versiya 8.2.1
 - **Kontakt oynasi — Liquid Glass:** chatda profil rasmi yoki ism bosilganda iOS 26 kabi oyna ochiladi:
   orqada chat kuchli xiralashadi, katta avatar, dumaloq shisha tugmalar (qo'ng'iroq, qidirish, fon, kontakt),
@@ -111,8 +116,8 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
 - **Sozlamalar → eng pastida:** Yangilanishlar 🔄 (ilova ichidan yuklab o'rnatish), Telegram kanal, Info (versiya, yaratuvchi)
 
 ## Ilova ichidan yangilanish
-Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.2.1**), build raqami = GitHub Actions run raqami.
-Release tegi `v8.2.1-b24` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
+Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.2.2**), build raqami = GitHub Actions run raqami.
+Release tegi `v8.2.2-b26` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
 Yangi versiya nomi kerak bo'lsa — `appVersion` ni o'zgartiring (masalan `7.1.0`).
 Ilova GitHub Releases'dagi eng so'nggi APK'ni tekshiradi.
 **Repo public (ochiq) bo'lishi kerak** — yopiq repo'dan ilova release'ni ko'ra olmaydi.
