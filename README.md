@@ -9,6 +9,18 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
   qo'yib yuborganda bitta yumshoq "suv" harakati bilan qaytadi
 - Android 12 da: xiralik + yarim shaffof rang; undan pastda oddiy shaffof fon
 
+## Versiya 8.2.0
+- **Asosiy rang:** Sozlamalar → Asosiy rang — 8 ta rang; tugmalar, havolalar va yuborilgan pufak shu rangda.
+- **Ilova ikonkasi:** 6 xil 3D shisha ikonka (Yashil, Ko'k, Binafsha, Shafaq, Grafit, Firuza) — `activity-alias` orqali.
+  Asosiy alias nomi `.MainActivity` saqlangan, shuning uchun yangilanganda bosh ekrandagi ikonka joyida qoladi.
+- **Bosh ekran vidjeti:** oxirgi suhbatlar iOS uslubidagi shisha kartochkada (tungi rejimga mos), o'qilmaganlar nuqtasi,
+  bosilsa — chat, ✎ — yangi xabar. Ilova qulflangan bo'lsa, xabar matni ko'rinmaydi.
+- **Yashirin suhbatlar:** suhbatni bosib turing → “Yashirish”. Ro'yxat, qidiruv va vidjetda ko'rinmaydi,
+  bildirishnomada faqat “Yangi xabar”. Sozlamalar → Maxfiylik → Yashirin suhbatlar (barmoq izi / PIN).
+- **Ovoz chiqarib o'qish:** xabar menyusida; kelgan SMS'ni avtomatik o'qish — Sozlamalar → Bildirishnomalar.
+- **Tarjima:** xabar menyusida — Google Tarjimon (o'zbek paketini yuklasangiz internetsiz), bo'lmasa translate.google.com.
+- **Eski kodlarni o'chirish:** tasdiqlash kodli SMS'lar 7 yoki 30 kundan keyin o'zi o'chadi (kuniga bir marta tekshiriladi).
+
 ## Versiya 8.1.1
 - **3D ikonkalar:** barcha ikonkalar hajmli — tepasi yorug', pasti to'q, shisha yaltirog'i va yumshoq soya.
   Sozlamalar va "Yangi nima bor" dagi rangli kvadratlar — 3D rangli shisha.
@@ -93,8 +105,8 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
 - **Sozlamalar → eng pastida:** Yangilanishlar 🔄 (ilova ichidan yuklab o'rnatish), Telegram kanal, Info (versiya, yaratuvchi)
 
 ## Ilova ichidan yangilanish
-Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.1.1**), build raqami = GitHub Actions run raqami.
-Release tegi `v8.1.1-b19` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
+Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.2.0**), build raqami = GitHub Actions run raqami.
+Release tegi `v8.2.0-b22` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
 Yangi versiya nomi kerak bo'lsa — `appVersion` ni o'zgartiring (masalan `7.1.0`).
 Ilova GitHub Releases'dagi eng so'nggi APK'ni tekshiradi.
 **Repo public (ochiq) bo'lishi kerak** — yopiq repo'dan ilova release'ni ko'ra olmaydi.
