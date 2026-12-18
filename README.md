@@ -9,6 +9,14 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
   qo'yib yuborganda bitta yumshoq "suv" harakati bilan qaytadi
 - Android 12 da: xiralik + yarim shaffof rang; undan pastda oddiy shaffof fon
 
+## Versiya 8.3.0
+- **Orolcha bo'yi millimetrda:** oddiy holatdagi bo'yi endi ekranning haqiqiy zichligi (ydpi) bo'yicha millimetrda —
+  odatiy **3.8 mm** (avval ~3.2 mm edi, kichik ko'rinardi). Sozlamalar → Doimiy orolcha → “Orolcha bo'yi” surgichi
+  (2.5–6 mm, 0.1 mm qadam) — surilganda orolcha darhol o'zgaradi. Eni avvalgidek kameraga qarab (o'zgarmadi).
+- **Ishlayotgan holat** (ovoz rejimi, qulf ochilishi, SMS) — avvalgidek 3 ta kamera bo'yi, oddiy bo'yidan albatta kattaroq.
+- **Ovoz rejimi (ovozli / ovozsiz / tebranish):** orolchada faqat animatsiyali ikonka, yonida yozuv chiqmaydi — yozuv orolchani
+  kengaytirib, status bardagi tarmoq tezligi belgisini to'sardi. “Ochildi” yozuvi qoladi.
+
 ## Versiya 8.2.9
 - **Orolcha o'lchami:** "bir kamera" ≈ ko'rinadigan linza (~7.5..9.5dp, kesik yo'lidan biroz kichraytirib olinadi).
   Oddiy holatda bo'yi — 2 ta kamera (status bar ikonkalaridan sal kattaroq), ishlayotganda (ovoz rejimi, qulf ochilishi,
@@ -170,8 +178,8 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
 - **Sozlamalar → eng pastida:** Yangilanishlar 🔄 (ilova ichidan yuklab o'rnatish), Telegram kanal, Info (versiya, yaratuvchi)
 
 ## Ilova ichidan yangilanish
-Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.2.9**), build raqami = GitHub Actions run raqami.
-Release tegi `v8.2.9-b40` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
+Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.3.0**), build raqami = GitHub Actions run raqami.
+Release tegi `v8.3.0-b42` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
 Yangi versiya nomi kerak bo'lsa — `appVersion` ni o'zgartiring (masalan `7.1.0`).
 Ilova GitHub Releases'dagi eng so'nggi APK'ni tekshiradi.
 **Repo public (ochiq) bo'lishi kerak** — yopiq repo'dan ilova release'ni ko'ra olmaydi.
