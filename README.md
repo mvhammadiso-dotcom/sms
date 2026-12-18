@@ -9,6 +9,24 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
   qo'yib yuborganda bitta yumshoq "suv" harakati bilan qaytadi
 - Android 12 da: xiralik + yarim shaffof rang; undan pastda oddiy shaffof fon
 
+## Versiya 8.4.0
+- **Bildirishnomalar orolchada:** boshqa ilovalardan kelgan bildirishnoma (va ilova yopiq paytdagi SMS) orolchada
+  kengayib ko'rsatiladi — yuboruvchi rasmi (ilova belgisi bilan) yoki ilova ikonkasi, sarlavha, 2 qator matn, ~5.5 s.
+  Bosish — bildirishnoma ochiladi (avto-yopiladiganlari paneldan ham olinadi), tepaga surish — yopiladi.
+  Faqat ochiq orolcha ustida kichik "bosish" oynasi turadi — qolgan ekran bosishlarni odatdagidek oladi.
+  Sozlamalar → Doimiy orolcha → “Bildirishnomalar orolchada” (yoqish/o'chirish) va “Ilovalar” — har bir ilova uchun alohida.
+  Tizim orolchasi ishlayotganda (qo'ng'iroq, musiqa, taymer, Live Update) yoki panel ochiq bo'lsa — orolcha ishlamaydi,
+  bildirishnomani tizim o'zi ko'rsatadi. Qulf ekranda bildirishnomalar orolchaga chiqmaydi. “Bildirishnomalarga kirish” kerak.
+- **Qulf ochilish usuli:** chapda ochilayotgan qulf, o'ngda usul ikonkasi — yuz (Face ID uslubi), barmoq izi yoki kod
+  (3x3 tugma). Tekshiruvda oq (yuz skanerlanayotganda "nafas oladi"), to'g'ri — oqdan yashilga o'tib sakraydi,
+  xato — qizil va silkinadi (yuz xatosida og'iz xafa). Yuz tanilib, qulf ekrani hali turgan bo'lsa — darhol yashil yuz,
+  keyin ochiq qulf turadi. “Ochildi” yozuvi olib tashlandi — orolchada yozuv yo'q.
+  Android usulni aytmaydi, shuning uchun: PIN/naqsh/parol oynasi ko'rinsa — kod; `isDeviceLocked` qulf ekran turganda
+  false bo'lsa — yuz; qulf ekranidagi tizim xabarlari (uz/ru/en: "tanilmadi", "noto'g'ri", "не распознано", "wrong"...) —
+  tegishli usul xatosi; to'lgan PIN birdan tozalansa — kod xato; qolgani vaqtga qarab (ekran yonishi bilan — barmoq izi).
+  Tekshiruv faqat qulf ekrani ko'rinib turganda (~5 marta/s, ko'pi bilan 1 daqiqa), bildirishnomalar hisobga olinmaydi.
+- `USE_FINGERPRINT` (faqat barmoq izi qo'yilganmi — ha/yo'q) va ishga tushiriladigan ilovalar ro'yxati (`<queries>`) qo'shildi.
+
 ## Versiya 8.3.0
 - **Orolcha bo'yi millimetrda:** oddiy holatdagi bo'yi endi ekranning haqiqiy zichligi (ydpi) bo'yicha millimetrda —
   odatiy **3.8 mm** (avval ~3.2 mm edi, kichik ko'rinardi). Sozlamalar → Doimiy orolcha → “Orolcha bo'yi” surgichi
@@ -178,8 +196,8 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
 - **Sozlamalar → eng pastida:** Yangilanishlar 🔄 (ilova ichidan yuklab o'rnatish), Telegram kanal, Info (versiya, yaratuvchi)
 
 ## Ilova ichidan yangilanish
-Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.3.0**), build raqami = GitHub Actions run raqami.
-Release tegi `v8.3.0-b42` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
+Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.4.0**), build raqami = GitHub Actions run raqami.
+Release tegi `v8.4.0-b44` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
 Yangi versiya nomi kerak bo'lsa — `appVersion` ni o'zgartiring (masalan `7.1.0`).
 Ilova GitHub Releases'dagi eng so'nggi APK'ni tekshiradi.
 **Repo public (ochiq) bo'lishi kerak** — yopiq repo'dan ilova release'ni ko'ra olmaydi.
