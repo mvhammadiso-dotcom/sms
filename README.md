@@ -9,6 +9,12 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
   qo'yib yuborganda bitta yumshoq "suv" harakati bilan qaytadi
 - Android 12 da: xiralik + yarim shaffof rang; undan pastda oddiy shaffof fon
 
+## Versiya 8.2.4
+- **Toza iOS dizayn:** 3D/“gem” effektlari olib tashlandi — ikonkalar tekis, sozlamalardagi rangli kvadratlar oddiy rangli fon,
+  tugmalardagi rangli yorug'lik soyasi yo'q.
+- **Yonga surish tugmalari:** iOS kabi qator balandligidagi tekis rangli bloklar (ikonka + yozuv), qatorga yopishib turadi.
+- **Tezlik:** har bir ikonka uchun alohida offscreen qatlam va ikki qavat soya chizilmaydi — ro'yxat aylantirish va sahifalar yengilroq.
+
 ## Versiya 8.2.3
 - **Yashirin suhbatlar — maxfiy kirish:** bosh sahifadagi ⚙ tugmasini bosib turing → barmoq izi / PIN → yashirin suhbatlar.
   Sozlamalardagi ko'rinadigan qator olib tashlandi.
@@ -123,8 +129,8 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
 - **Sozlamalar → eng pastida:** Yangilanishlar 🔄 (ilova ichidan yuklab o'rnatish), Telegram kanal, Info (versiya, yaratuvchi)
 
 ## Ilova ichidan yangilanish
-Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.2.3**), build raqami = GitHub Actions run raqami.
-Release tegi `v8.2.3-b28` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
+Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.2.4**), build raqami = GitHub Actions run raqami.
+Release tegi `v8.2.4-b30` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
 Yangi versiya nomi kerak bo'lsa — `appVersion` ni o'zgartiring (masalan `7.1.0`).
 Ilova GitHub Releases'dagi eng so'nggi APK'ni tekshiradi.
 **Repo public (ochiq) bo'lishi kerak** — yopiq repo'dan ilova release'ni ko'ra olmaydi.
