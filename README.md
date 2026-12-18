@@ -9,6 +9,15 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
   qo'yib yuborganda bitta yumshoq "suv" harakati bilan qaytadi
 - Android 12 da: xiralik + yarim shaffof rang; undan pastda oddiy shaffof fon
 
+## Versiya 8.2.8
+- **Orolcha kamera o'lchamida:** o'lcham kamera teshigining haqiqiy shaklidan (Android 12+ cutout path) olinadi —
+  ko'p telefonlar beradigan status bar balandligidagi katta to'rtburchak hisobga olinmaydi. Bo'yi — 3 ta kamera hajmi,
+  eni — bo'yidan ~3.3 baravar. Ilova ichidagi SMS orolchasi ham shunday.
+- **Qulf ekran:** qulf holati ekran signallaridan tashqari oynalar o'zgarishidan ham aniqlanadi; ekran o'chganda orolcha o'chirilmaydi.
+- **Tizim orolchasi:** musiqa yoki qo'ng'iroq (oddiy, internet, jiringlash) tizim ovozidan ruxsatsiz aniqlanadi —
+  shu paytda orolcha yashirinadi; zaryadlash boshlanganda/tugaganda ham bir necha soniya yashirinadi.
+- **Ovoz rejimi animatsiyasi** orolcha yashirin paytda (masalan, boshqaruv markazi ochiq) kelsa — panel yopilgach ko'rsatiladi.
+
 ## Versiya 8.2.7
 - **Doimiy orolcha (Dynamic Island):** Sozlamalar → Doimiy orolcha. Kamera teshigi atrofida doim qora orolcha —
   ilovada, boshqa ilovalarda va qulf ekranda ham (“Maxsus imkoniyatlar” xizmati orqali chiziladi; ekran matnini o'qimaydi).
@@ -151,8 +160,8 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
 - **Sozlamalar → eng pastida:** Yangilanishlar 🔄 (ilova ichidan yuklab o'rnatish), Telegram kanal, Info (versiya, yaratuvchi)
 
 ## Ilova ichidan yangilanish
-Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.2.7**), build raqami = GitHub Actions run raqami.
-Release tegi `v8.2.7-b36` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
+Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.2.8**), build raqami = GitHub Actions run raqami.
+Release tegi `v8.2.8-b38` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
 Yangi versiya nomi kerak bo'lsa — `appVersion` ni o'zgartiring (masalan `7.1.0`).
 Ilova GitHub Releases'dagi eng so'nggi APK'ni tekshiradi.
 **Repo public (ochiq) bo'lishi kerak** — yopiq repo'dan ilova release'ni ko'ra olmaydi.
