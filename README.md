@@ -9,6 +9,16 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
   qo'yib yuborganda bitta yumshoq "suv" harakati bilan qaytadi
 - Android 12 da: xiralik + yarim shaffof rang; undan pastda oddiy shaffof fon
 
+## Versiya 8.2.9
+- **Orolcha o'lchami:** "bir kamera" ≈ ko'rinadigan linza (~7.5..9.5dp, kesik yo'lidan biroz kichraytirib olinadi).
+  Oddiy holatda bo'yi — 2 ta kamera (status bar ikonkalaridan sal kattaroq), ishlayotganda (ovoz rejimi, qulf ochilishi,
+  SMS) — 3 ta kamera; bo'y o'zgarishi prujina animatsiyasi bilan. Orolcha aynan status bar o'rtasida turadi, eni kichikroq —
+  tarmoq ikonkalarini to'smaydi. Qulf belgisi oddiy bo'yda ko'rsatiladi.
+- **Tuzatish:** tebranish va qulf ochilish yozuvi noto'g'ri joyda chizilishi mumkin edi (ikonka chizish chegarani buzardi).
+- **Yonga surish — yangi tugmalar:** to'liq rangli dumaloq tugma, oq ikonka, yozuvsiz (iOS 26 kabi). Diametri joy kengligidan
+  hech qachon oshmaydi — doiralar yon tomondan kesilmaydi (qora chiziqlar yo'q), barmoq surilgan sari tekis kattalashib chiqadi
+  (navbatma-navbat "pufaklanish" olib tashlandi). Oxirigacha surilsa asosiy tugma kapsulaga cho'ziladi, qolganlari ichiga kiradi.
+
 ## Versiya 8.2.8
 - **Orolcha kamera o'lchamida:** o'lcham kamera teshigining haqiqiy shaklidan (Android 12+ cutout path) olinadi —
   ko'p telefonlar beradigan status bar balandligidagi katta to'rtburchak hisobga olinmaydi. Bo'yi — 3 ta kamera hajmi,
@@ -160,8 +170,8 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
 - **Sozlamalar → eng pastida:** Yangilanishlar 🔄 (ilova ichidan yuklab o'rnatish), Telegram kanal, Info (versiya, yaratuvchi)
 
 ## Ilova ichidan yangilanish
-Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.2.8**), build raqami = GitHub Actions run raqami.
-Release tegi `v8.2.8-b38` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
+Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.2.9**), build raqami = GitHub Actions run raqami.
+Release tegi `v8.2.9-b40` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
 Yangi versiya nomi kerak bo'lsa — `appVersion` ni o'zgartiring (masalan `7.1.0`).
 Ilova GitHub Releases'dagi eng so'nggi APK'ni tekshiradi.
 **Repo public (ochiq) bo'lishi kerak** — yopiq repo'dan ilova release'ni ko'ra olmaydi.
