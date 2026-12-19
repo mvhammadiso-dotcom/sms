@@ -9,6 +9,13 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
   qo'yib yuborganda bitta yumshoq "suv" harakati bilan qaytadi
 - Android 12 da: xiralik + yarim shaffof rang; undan pastda oddiy shaffof fon
 
+## Versiya 8.4.1
+- **Bildirishnoma orolchada — ixcham:** endi orolcha kengaymaydi va tizim bildirishnomasi ustiga chiqmaydi. Bildirishnomaning
+  o'zi odatdagidek chiqadi, orolcha esa ovoz rejimi / qulf ochilishidagidek qisqa (~2.6 s) 3 kamera bo'yiga kattalashib,
+  chapda (soat tomonda) ilova ikonkasini, o'ngda shu ilovaning paneldagi bildirishnomalari sonini ko'rsatadi (1–99).
+- Bildirishnoma matni, sarlavhasi va yuboruvchi rasmi endi umuman o'qilmaydi — faqat qaysi ilovadan kelgani va soni.
+- Orolcha ustidagi bosish oynasi olib tashlandi; orolcha oynasi yana kamera atrofidagi kichik joyni egallaydi.
+
 ## Versiya 8.4.0
 - **Bildirishnomalar orolchada:** boshqa ilovalardan kelgan bildirishnoma (va ilova yopiq paytdagi SMS) orolchada
   kengayib ko'rsatiladi — yuboruvchi rasmi (ilova belgisi bilan) yoki ilova ikonkasi, sarlavha, 2 qator matn, ~5.5 s.
@@ -196,8 +203,8 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
 - **Sozlamalar → eng pastida:** Yangilanishlar 🔄 (ilova ichidan yuklab o'rnatish), Telegram kanal, Info (versiya, yaratuvchi)
 
 ## Ilova ichidan yangilanish
-Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.4.0**), build raqami = GitHub Actions run raqami.
-Release tegi `v8.4.0-b44` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
+Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.4.1**), build raqami = GitHub Actions run raqami.
+Release tegi `v8.4.1-b46` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
 Yangi versiya nomi kerak bo'lsa — `appVersion` ni o'zgartiring (masalan `7.1.0`).
 Ilova GitHub Releases'dagi eng so'nggi APK'ni tekshiradi.
 **Repo public (ochiq) bo'lishi kerak** — yopiq repo'dan ilova release'ni ko'ra olmaydi.
