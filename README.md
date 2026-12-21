@@ -9,6 +9,23 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
   qo'yib yuborganda bitta yumshoq "suv" harakati bilan qaytadi
 - Android 12 da: xiralik + yarim shaffof rang; undan pastda oddiy shaffof fon
 
+## Versiya 8.5.0
+- **Tizim orolchasi ustiga chiqmaydi (hotspot va boshqalar):** ba'zi tizim orolchalari bildirishnoma emas (HyperOS'da
+  hotspotga qurilma ulanganda, Bluetooth, zaryad...). Endi "Maxsus imkoniyatlar" xizmati status bar oynasiga qaraydi:
+  kamera teshigini yopib turgan, unga nisbatan markazlashgan tizim elementi yoki kichik tizim oynasi chiqsa — orolchamiz
+  kameraga kirib yashirinadi, yo'qolgach qaytadi. Faqat kamera atrofidagi elementlar tekshiriladi (≤3 marta/s, faqat
+  status bar o'zgarganda), matn o'qilmaydi. Hotspot yoqilganda/o'chganda va hotspot bildirishnomasida ham qisqa yashirinadi.
+  Xizmatga `typeWindowContentChanged` va `flagIncludeNotImportantViews` qo'shildi.
+- **Yuklash / yuborish orolchada:** boshqa ilova progress bildirishnomasi ko'rsatsa (Telegram'da video yuborish,
+  brauzer/Play yuklab olishi...) — orolchada chapda ilova ikonkasi, o'ngda halqa (foiz bo'yicha to'ladi) va strelka:
+  pastga — yuklab olish (ko'k), tepaga — yuborish (yashil). Noaniq jarayonda halqa aylanadi (~30 kadr/s).
+  **Bir marta bosish** — orolcha kengayadi: "Yuklab olinmoqda / Yuborilmoqda" (bir nechta bo'lsa "· 2 ta"), foiz va
+  chiziq; yana bosish yoki 6 s — yig'iladi; pastga surish — bildirishnomalar paneli ochiladi. Tugaganda — halqa to'lib
+  yashil belgi (xato bo'lsa — qizil). Bildirishnomalar yoki ovoz rejimi chiqsa — ular tugagach jarayon qaytadi;
+  qulf ekranda — qulf belgisi ustun. Sozlamalar → Doimiy orolcha → “Yuklashlar orolchada”; “Ilovalar” ro'yxati bunga ham
+  tegishli. Yo'nalish tizim ikonkasidan (`stat_sys_upload/download`) yoki matndan (faqat telefonda) aniqlanadi.
+  Bosiladigan kichik oyna faqat jarayon ko'rinib turganda orolcha ustida turadi.
+
 ## Versiya 8.4.1
 - **Bildirishnoma orolchada — ixcham:** endi orolcha kengaymaydi va tizim bildirishnomasi ustiga chiqmaydi. Bildirishnomaning
   o'zi odatdagidek chiqadi, orolcha esa ovoz rejimi / qulf ochilishidagidek qisqa (~2.6 s) 3 kamera bo'yiga kattalashib,
@@ -203,8 +220,8 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
 - **Sozlamalar → eng pastida:** Yangilanishlar 🔄 (ilova ichidan yuklab o'rnatish), Telegram kanal, Info (versiya, yaratuvchi)
 
 ## Ilova ichidan yangilanish
-Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.4.1**), build raqami = GitHub Actions run raqami.
-Release tegi `v8.4.1-b46` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
+Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.5.0**), build raqami = GitHub Actions run raqami.
+Release tegi `v8.5.0-b48` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
 Yangi versiya nomi kerak bo'lsa — `appVersion` ni o'zgartiring (masalan `7.1.0`).
 Ilova GitHub Releases'dagi eng so'nggi APK'ni tekshiradi.
 **Repo public (ochiq) bo'lishi kerak** — yopiq repo'dan ilova release'ni ko'ra olmaydi.
