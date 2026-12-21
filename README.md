@@ -9,6 +9,22 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
   qo'yib yuborganda bitta yumshoq "suv" harakati bilan qaytadi
 - Android 12 da: xiralik + yarim shaffof rang; undan pastda oddiy shaffof fon
 
+## Versiya 8.5.1
+- **Orolcha yonib-o'chishi tuzatildi:** status bar bo'yicha tizim orolchasini aniqlash endi ehtiyotkor — element ketma-ket
+  2 marta topilsa yashiradi, ~0.6 s yo'q bo'lsa qaytadi; kameradan ancha keng bo'lishi kerak. Bir xil element 30 s dan ko'p
+  tursa yoki daqiqasiga 4 marta yashirsa — status barning oddiy qismi deb hisoblanib, bundan buyon e'tiborga olinmaydi
+  (eslab qolinadi). Hotspot bildirishnomasi faqat birinchi chiqqanda, hotspot esa faqat yoqilish/o'chishda yashiradi
+  (ulangan qurilmalar soni yangilanganda emas). Sozlamalarda “Tizim orolchasini ekrandan bilish” — o'chirsa bo'ladi.
+- **Orolcha tekshiruvi** (Sozlamalar): orolcha oxirgi 6 marta nega yashiringani (vaqt va sabab, masalan
+  “tizim orolchasi ekranda (… 120x32)”) va oxirgi aniqlangan jarayon — muammoni topish uchun.
+- **Yuklash / yuborish — har qanday ilovada:** ilova bildirishnomada jarayon ko'rsatmasa ham (Telegram rasm/fayl yuborish,
+  ko'p brauzerlar) telefonning umumiy trafigi (`TrafficStats`, ruxsatsiz) kuzatiladi: ~1.6 s davomida ≥96 KB/s yuborilsa —
+  yuborish, ~3.2 s davomida ≥600 KB/s yuklansa — yuklab olish (video oqimidan ajratish uchun). Orolchada shu paytdagi ilova
+  ikonkasi (bosh ekranda bo'lsa — globus), strelka va aylanuvchi halqa; bosilsa — hajm ("Yuborilmoqda · 12.4 MB") va tezlik
+  ("1.3 MB/s"). Tezlik tushsa — tugadi (≥1 MB bo'lsa yashil belgi). Musiqa/qo'ng'iroq, hotspot yoqiq, qulf ekranda ishlamaydi;
+  “Ilovalar”da o'chirilgan ilova uchun ko'rsatilmaydi. Bildirishnomada foiz bo'lsa — o'sha ustun.
+- **“Yuklashni sinab ko'rish”** — orolchada 6 soniyalik namunaviy yuklab olish (ko'rinishini tekshirish uchun).
+
 ## Versiya 8.5.0
 - **Tizim orolchasi ustiga chiqmaydi (hotspot va boshqalar):** ba'zi tizim orolchalari bildirishnoma emas (HyperOS'da
   hotspotga qurilma ulanganda, Bluetooth, zaryad...). Endi "Maxsus imkoniyatlar" xizmati status bar oynasiga qaraydi:
@@ -220,8 +236,8 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
 - **Sozlamalar → eng pastida:** Yangilanishlar 🔄 (ilova ichidan yuklab o'rnatish), Telegram kanal, Info (versiya, yaratuvchi)
 
 ## Ilova ichidan yangilanish
-Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.5.0**), build raqami = GitHub Actions run raqami.
-Release tegi `v8.5.0-b48` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
+Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.5.1**), build raqami = GitHub Actions run raqami.
+Release tegi `v8.5.1-b50` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
 Yangi versiya nomi kerak bo'lsa — `appVersion` ni o'zgartiring (masalan `7.1.0`).
 Ilova GitHub Releases'dagi eng so'nggi APK'ni tekshiradi.
 **Repo public (ochiq) bo'lishi kerak** — yopiq repo'dan ilova release'ni ko'ra olmaydi.
