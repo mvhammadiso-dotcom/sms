@@ -9,6 +9,22 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
   qo'yib yuborganda bitta yumshoq "suv" harakati bilan qaytadi
 - Android 12 da: xiralik + yarim shaffof rang; undan pastda oddiy shaffof fon
 
+## Versiya 8.6.1
+iOS 26 skrinshotlari bilan bir xil qilindi:
+- **Yonga surish:** o'ngga — bitta ko'k tugma (o'qilgan/o'qilmagan), chapga — binafsha (ovozsiz) va qizil (o'chirish).
+  Surilgan qator yumaloq kulrang kartaga aylanadi, balandligi o'zgarmaydi; oxirigacha surish amalni bajaradi.
+- **O'chirish oynasi:** chapga tekislangan matn va kulrang kapsula ichida qizil "O'chirish", tugma yonida chiqadi.
+- **Ro'yxat paneli:** tepada "Tahrirlash" kapsulasi (tanlash / sozlamalar / o'chirilganlar; bosib turish — yashirin
+  suhbatlar), o'rtada sarlavha, o'ngda filtr (yoqilganda to'liq ko'k). Pastda doimiy "Qidirish" kapsulasi va ✎
+  (qidiruvda — ✕). Tanlash rejimi: tanlangan qator chetdan-chetgacha kulrang, pastda "O'qilgan/O'qilmagan" va 🗑.
+- **Bo'sh holatlar:** har bir filtrda kulrang pufak + "Xabarlar yo'q" + izoh. Yaqinda o'chirilganlar — oq fon,
+  pastda "Hammasini tiklash" va 🗑.
+- **Bosib turish:** suhbatning qisqa ko'rinishi (foni bilan) va ostida menyu.
+- **Qidiruv:** xabarlar haqiqiy pufak ko'rinishida, "Xabarlar"/"Rasmlar" sarlavhalari "Hammasi" bilan, rasmda avatar.
+- **Chat:** tahrirlash o'z joyida (xiralik, ✕ | matn | ✓); rasmlar paneli yozish maydoni ostida, tartib raqamlari
+  bilan; "+" menyusi katta qatorlar bilan (Chizma — oq doira); rasm ko'rish qora fonda, "Rasm ⌄" kartasi,
+  pastda kattalashtirish + javob kapsulasi va ulashish.
+
 ## Versiya 8.6.0
 iOS 26 Xabarlar ilovasidagi funksiyalar:
 - **Rasm yuborish (MMS):** "+" menyusi (Kamera, Rasmlar, Chizma, Joylashuv, Tezkor javoblar, Keyinroq yuborish — rangli
@@ -279,8 +295,8 @@ iOS 26 Xabarlar ilovasidagi funksiyalar:
 - **Sozlamalar → eng pastida:** Yangilanishlar 🔄 (ilova ichidan yuklab o'rnatish), Telegram kanal, Info (versiya, yaratuvchi)
 
 ## Ilova ichidan yangilanish
-Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.6.0**), build raqami = GitHub Actions run raqami.
-Release tegi `v8.6.0-b54` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
+Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.6.1**), build raqami = GitHub Actions run raqami.
+Release tegi `v8.6.1-b56` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
 Yangi versiya nomi kerak bo'lsa — `appVersion` ni o'zgartiring (masalan `7.1.0`).
 Ilova GitHub Releases'dagi eng so'nggi APK'ni tekshiradi.
 **Repo public (ochiq) bo'lishi kerak** — yopiq repo'dan ilova release'ni ko'ra olmaydi.
