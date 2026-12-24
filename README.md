@@ -9,6 +9,36 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
   qo'yib yuborganda bitta yumshoq "suv" harakati bilan qaytadi
 - Android 12 da: xiralik + yarim shaffof rang; undan pastda oddiy shaffof fon
 
+## Versiya 8.6.0
+iOS 26 Xabarlar ilovasidagi funksiyalar:
+- **Rasm yuborish (MMS):** "+" menyusi (Kamera, Rasmlar, Chizma, Joylashuv, Tezkor javoblar, Keyinroq yuborish — rangli
+  dumaloq ikonkalar). Rasmlar paneli (so'nggi rasmlar katakchada, birinchi katak — kamera, "Hammasi" — tizim galereyasi).
+  Tanlangan rasmlar yozish maydoni ichida, har birida ✕; matn joyida "Izoh qo'shing yoki yuboring". Rasm operator
+  chegarasiga (odatda 300 KB) siqiladi, m-send-req PDU qo'lda yig'iladi va `SmsManager.sendMultimediaMessage` bilan
+  yuboriladi; asosiy SMS ilova bo'lsa `content://mms` ga yoziladi (Yuborilmoqda → Yuborildi/Xato, qayta yuborish).
+- **MMS qabul qilish:** WAP push → m-notification-ind → `downloadMultimediaMessage` → m-retrieve-conf ochiladi va
+  Kiruvchilarga yoziladi, bildirishnoma "📷 Rasm". Mobil internet yoqilgan bo'lishi kerak.
+- **Chizma:** oq qog'oz, qalam / ingichka qalam / marker (80% shaffof) / o'chirg'ich, orqaga-oldinga, rang tanlash
+  (Katakcha, Spektr, Slayderlar + shaffoflik, saqlangan ranglar). ✓ — rasm bo'lib maydonga qo'shiladi.
+- **Rasm ko'rish oynasi:** to'liq ekran, chimchilab / ikki marta bosib kattalashtirish, pastga tortib yopish, yonga surib
+  keyingi rasm. "Rasm ⌄" menyusi: "Rasm · JPEG · 33 KB", Rasmlar'ga saqlash, Ulashish, Chop etish.
+- **Joylashuv yuborish:** ruxsat so'raladi; joylashuv o'chiq bo'lsa — "Sozlamalar / Bekor qilish" oynasi. Matnga Google
+  Maps havolasi qo'shiladi.
+- **Effekt bilan yuborish:** yuborish tugmasini bosib turing → Pufak (Zarb, Baland, Yumshoq, Ko'rinmas siyoh) yoki Ekran
+  (konfetti, sharlar, yuraklar, mushaklar, qor). Ko'rinmas siyoh — bosilguncha matn zarrachalar ostida. Effektlar faqat shu
+  telefonda ko'rinadi (SMS'da bunday maydon yo'q).
+- **Javob berish:** xabarni bosib turing → "Javob berish". Javob pufagi ustida iqtibos, asosiy xabar ostida "N ta javob ›" —
+  bosilsa zanjir oynasi (orqa fon xira, pastda javob yozish).
+- **Tahrirlash:** "Yuborilmoqda…" kapsulasida "Tahrirlash" — matn maydonga qaytadi, ✕ — asl holicha, ✓ — tahrirlangani ketadi.
+- **Ovoz bilan yozish:** maydon bo'sh bo'lsa o'ngda to'lqin tugmasi (tizim nutqni aniqlash oynasi).
+- **Kontakt oynasi:** "Ma'lumot | Fonlar" — fonlar shu oynaning o'zida (umumiy, fonsiz, rasm, gradientlar, ranglar).
+- **Ro'yxat:** filtr menyusida Xabarlarni tanlash, Xabarlar, Ma'lum/Noma'lum, Tranzaksiyalar, Reklama, Spam (qo'lda belgilash
+  + kalit so'zlar), Yaqinda o'chirilganlar, O'qilmaganlar. Tanlash rejimi: doirachalar, ko'k ✓, pastda "Hammasini o'qish" va
+  savat. O'chirish — tugma yonida kichik shisha tasdiq oynasi. iOS kabi bo'sh holatlar.
+- **Qidiruv:** mos suhbatlardagi rasmlar ("Rasmlar — Hammasi"), topilgan so'z sariq bilan belgilanadi.
+- Yangi ruxsatlar: rasmlar (`READ_MEDIA_IMAGES` / `READ_MEDIA_VISUAL_USER_SELECTED`, eski Android'da xotira) va joylashuv.
+  Kamera ruxsati kerak emas (tizim kamera ilovasi ishlatiladi).
+
 ## Versiya 8.5.2
 - **Qulf ochilish usuli aniqroq:** endi qulf ekranda ekranga necha marta tegilgani sanaladi (1x1 piksellik oyna
   `FLAG_WATCH_OUTSIDE_TOUCH` bilan "tashqaridagi tegish" xabarini oladi — joyi va nima bosilgani noma'lum, faqat soni):
@@ -249,8 +279,8 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
 - **Sozlamalar → eng pastida:** Yangilanishlar 🔄 (ilova ichidan yuklab o'rnatish), Telegram kanal, Info (versiya, yaratuvchi)
 
 ## Ilova ichidan yangilanish
-Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.5.2**), build raqami = GitHub Actions run raqami.
-Release tegi `v8.5.2-b52` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
+Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.6.0**), build raqami = GitHub Actions run raqami.
+Release tegi `v8.6.0-b54` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
 Yangi versiya nomi kerak bo'lsa — `appVersion` ni o'zgartiring (masalan `7.1.0`).
 Ilova GitHub Releases'dagi eng so'nggi APK'ni tekshiradi.
 **Repo public (ochiq) bo'lishi kerak** — yopiq repo'dan ilova release'ni ko'ra olmaydi.
