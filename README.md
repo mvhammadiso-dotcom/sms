@@ -9,6 +9,14 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
   qo'yib yuborganda bitta yumshoq "suv" harakati bilan qaytadi
 - Android 12 da: xiralik + yarim shaffof rang; undan pastda oddiy shaffof fon
 
+## Versiya 8.6.2
+Tuzatishlar:
+- **Shisha qorayishi:** oyna kattalashib/sirpanib chiqqanda yoki kontakt oynasi aylantirilganda shisha eski joydagi
+  fonni ko'rsatib qolardi (fon chegarasidan tashqarisi qora bo'lib chiqardi — o'chirish oynasi, "Bloklash" kartasi).
+  Endi shisha o'z joyini kuzatadi va fonni qayta oladi; chegaradan tashqarisi sahifa rangida.
+- **Bosib turish oynasi:** menyu doim to'liq ko'rinadi (pastdan kesilmaydi), suhbat kartasi qolgan joyga sig'adi,
+  oxirgi xabarlar pastda turadi; menyu kengroq, "Ovozsiz qilish" qisqa yozuvi.
+
 ## Versiya 8.6.1
 iOS 26 skrinshotlari bilan bir xil qilindi:
 - **Yonga surish:** o'ngga — bitta ko'k tugma (o'qilgan/o'qilmagan), chapga — binafsha (ovozsiz) va qizil (o'chirish).
@@ -295,8 +303,8 @@ iOS 26 Xabarlar ilovasidagi funksiyalar:
 - **Sozlamalar → eng pastida:** Yangilanishlar 🔄 (ilova ichidan yuklab o'rnatish), Telegram kanal, Info (versiya, yaratuvchi)
 
 ## Ilova ichidan yangilanish
-Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.6.1**), build raqami = GitHub Actions run raqami.
-Release tegi `v8.6.1-b56` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
+Versiya nomi `gradle.properties` dagi `appVersion` (hozir **8.6.2**), build raqami = GitHub Actions run raqami.
+Release tegi `v8.6.2-b58` ko'rinishida: ilova `-b` dan keyingi raqamni o'zinikidan katta bo'lsa, yangilanish bor deb biladi.
 Yangi versiya nomi kerak bo'lsa — `appVersion` ni o'zgartiring (masalan `7.1.0`).
 Ilova GitHub Releases'dagi eng so'nggi APK'ni tekshiradi.
 **Repo public (ochiq) bo'lishi kerak** — yopiq repo'dan ilova release'ni ko'ra olmaydi.
