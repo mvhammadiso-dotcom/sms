@@ -1,8 +1,8 @@
 import time
 from telefon import *
 
-begin('uz.mros.messages', 'ilova.apk')
-print('rol:', sh('cmd', 'role', 'add-role-holder', '--user', '0', 'android.app.role.SMS', PKG))
+PKG = begin('uz.mros.messages', 'ilova.apk')
+print('rol:', sh('cmd', 'role', 'add-role-holder', '--user', '0', 'android.app.role.SMS', 'uz.mros.messages'))
 print('asosiy SMS:', sh('cmd', 'role', 'get-role-holders', '--user', '0', 'android.app.role.SMS'))
 for who in ('com.android.shell', 'root'):
     sh('cmd', 'appops', 'set', who, 'WRITE_SMS', 'allow')
@@ -54,11 +54,11 @@ start(wait=6)
 tap('Tahrirlash', wait=2)
 tap('Sozlamalar', wait=4)
 shot('03-sozlamalar')
-if scroll_to('Kamchilik yozish'):
+if scroll_to('Kamchilik yozish', n=20):
     shot('04-yangilanishlar')
     tap('Kamchilik yozish', wait=3)
     shot('05-kamchilik-yozish')
 dark(True)
 sh('am', 'force-stop', PKG)
-start(wait=6)
+start(wait=12)
 shot('06-qora-rejim')

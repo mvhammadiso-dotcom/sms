@@ -151,7 +151,9 @@ def put(local, path):
     for p in (d, path):
         sh('chown', own, p)
         sh('chcon', ctx, p)
-    print(sh('ls', '-laZ', d))
+    # ilova fonda qayta yongan bo'lsa, eski ma'lumotni xotirada ushlab turmasin
+    sh('am', 'force-stop', PKG)
+    print(sh('ls', '-la', d), sh('md5sum', path), subprocess.run(['md5sum', local], capture_output=True, text=True).stdout)
 
 
 def status_bar():
@@ -190,6 +192,7 @@ def begin(pkg, apk, perms=()):
     adb('logcat', '-b', 'crash', '-c')
     dark(False)
     status_bar()
+    return pkg
 
 
 PKG, W, H = '', 0, 0
