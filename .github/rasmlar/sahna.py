@@ -16,7 +16,7 @@ M = [(3, 1, 'Rasmlar uchun rahmat!', 300), (1, 1, 'Ertaga soat 10 da uchrashamiz
      (0, 2, 'Men choy va non olib boraman', 15), (0, 1, 'Ajoyib, unda ertaga ko‘rishamiz', 4)]
 for who, typ, body, ago in M:
     insert('content://sms', address=people[who][1], body=body, date=now - ago * 60000, type=typ, read=0 if who == 0 and ago == 4 else 1)
-insert('content://sms/inbox', address='BANK', body='Tasdiqlash kodi: 482913. Uni hech kimga aytmang.', date=now - 50 * 60000, read=1)
+insert('content://sms/inbox', address='BANK', body='Tasdiqlash kodi 482913. Uni hech kimga aytmang.', date=now - 50 * 60000, read=1)
 start(wait=8)
 tap('Davom etish', tries=2, wait=4)
 tap('Davom etish', tries=1, wait=3)
