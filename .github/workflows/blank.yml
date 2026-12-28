@@ -88,11 +88,6 @@ jobs:
           echo "Topildi: $APK"
           cp "$APK" MROS-Xabarlar.apk
           ls -la MROS-Xabarlar.apk
-          # Versiya nomi gradle.properties'dan (appVersion=8.6.2)
-          V=$(grep -E '^appVersion=' gradle.properties 2>/dev/null | head -n 1 | cut -d= -f2 | tr -d '[:space:]')
-          if [ -z "$V" ]; then V=8.6.2; fi
-          echo "APP_VERSION=$V" >> "$GITHUB_ENV"
-          echo "Versiya: $V (build ${{ github.run_number }})"
           echo "## ✅ APK tayyor — Releases bo'limidan yuklab oling" >> "$GITHUB_STEP_SUMMARY"
 
       - uses: actions/upload-artifact@v4
