@@ -9,6 +9,17 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
   qo'yib yuborganda bitta yumshoq "suv" harakati bilan qaytadi
 - Android 12 da: xiralik + yarim shaffof rang; undan pastda oddiy shaffof fon
 
+## Versiya 17.0.3
+Doimiy orolcha hamma telefonlarda (Samsung, Pixel, Oppo, Vivo, Honor, Tecno...):
+- **Samsung'da chiqmasligi tuzatildi:** One UI panel yopiq paytda ham ekranda turadigan to'liq ekranli tizim qatlamini
+  "panel ochiq" deb o'ylab, orolchani doim yashirib qo'yardi. Endi faqat haqiqatan ochilgan (faol) panel hisoblanadi.
+- **Tizim orolchasi yo'q telefonlar** (Samsung, Pixel va b.): musiqa, taymer yoki VPN bildirishnomasi paytida orolcha
+  yashirinmaydi — u faqat o'z tizim orolchasi bor telefonlarda (Xiaomi, Oppo, Vivo, Honor, Android 16+) joy bo'shatadi.
+- **Oyna chizilmasa** — soddaroq oyna bilan 5 martagacha qayta urinadi.
+- **Sozlamalar → Doimiy orolcha:** jonli "Holat" qatori (ekranda / yashirin va sababi / xizmat ishlamayapti), yoqishda
+  qadamma-qadam yo'riqnoma, Android 13+ "Cheklangan sozlamalar" tugmasi va har bir brendning fonda ishlash sozlamasi
+  (Samsung — "Uxlamaydigan ilovalar", Xiaomi — avtomatik ishga tushirish, Oppo/Vivo/Huawei/Tecno...).
+
 ## Versiya 8.6.2
 Tuzatishlar:
 - **Shisha qorayishi:** oyna kattalashib/sirpanib chiqqanda yoki kontakt oynasi aylantirilganda shisha eski joydagi
