@@ -9,6 +9,17 @@ Kotlin + Jetpack Compose. Haqiqiy Liquid Glass (Android 13+, AGSL shader):
   qo'yib yuborganda bitta yumshoq "suv" harakati bilan qaytadi
 - Android 12 da: xiralik + yarim shaffof rang; undan pastda oddiy shaffof fon
 
+## Versiya 17.0.4
+Samsung'da orolcha hali ham yashirin turardi ("Holat: Yashirin"):
+- **Sabab:** Android 16 (One UI 8) da ilova Samsung'ni ham "kamera yonida tizim orolchasi bor" deb hisoblardi va musiqa,
+  VPN taymeri, Live bildirishnoma yoki ovoz paytida orolchani yashirib qo'yardi. Samsung va Pixel'da bular status bar
+  chap tomonida chiqadi — endi ular uchun orolcha yashirinmaydi.
+- **Yangi kalit "Tizim orolchasiga joy berish":** Xiaomi, Oppo, Vivo, Honor, Huawei'da odatda yoqiq, Samsung, Pixel va
+  boshqalarda o'chiq. O'chiq bo'lsa orolcha faqat panel tortilganda va telefon yotiq turganda yashirinadi.
+- **Bildirishnoma banneri** faqat yangi bildirishnoma kelganda orolchani qisqa yashiradi (tez-tez yangilanadigan
+  bildirishnomalar uni doim yashirib qo'ymaydi).
+- **"Holat"** qatori ostida yashirinish sababi to'liq yoziladi.
+
 ## Versiya 17.0.3
 Doimiy orolcha hamma telefonlarda (Samsung, Pixel, Oppo, Vivo, Honor, Tecno...):
 - **Samsung'da chiqmasligi tuzatildi:** One UI panel yopiq paytda ham ekranda turadigan to'liq ekranli tizim qatlamini
